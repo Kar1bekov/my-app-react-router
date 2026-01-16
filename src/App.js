@@ -1,24 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import { Routes, Route } from 'react-router-dom';
+import { Suspense, lazy } from 'react';
+// import Layout from './papka/Layout.jsx';
+// import City from './papka/City.jsx';
+// import Cars from './papka/Cars.jsx';
+// import Animals from './papka/Animals.jsx';
+   
+const Layout =lazy(() => import('./papka/Layout.jsx') )
+const City =lazy(() => import('./papka/City.jsx') )
+const Cars =lazy(() => import('./papka/Cars.jsx') )
+const Animals =lazy(() => import('./papka/Animals.jsx') )
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Layout />
+      <Routes>
+        <Route path="/" element={<City />} />
+        <Route path="/city" element={<City />} />
+        <Route path="/cars" element={<Cars />} />
+        <Route path="/animals" element={<Animals />} />
+      </Routes>
+    </>
   );
 }
 
