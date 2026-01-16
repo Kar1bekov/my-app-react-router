@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.js": "/my-app-react-router/static/js/main.8dad2cc5.js",
+    "static/js/702.35efa09a.chunk.js": "/my-app-react-router/static/js/702.35efa09a.chunk.js",
+    "static/js/609.7c3995f1.chunk.js": "/my-app-react-router/static/js/609.7c3995f1.chunk.js",
+    "static/js/909.86eb38c5.chunk.js": "/my-app-react-router/static/js/909.86eb38c5.chunk.js",
+    "static/js/121.1aff82c5.chunk.js": "/my-app-react-router/static/js/121.1aff82c5.chunk.js",
+    "index.html": "/my-app-react-router/index.html",
+    "main.8dad2cc5.js.map": "/my-app-react-router/static/js/main.8dad2cc5.js.map",
+    "702.35efa09a.chunk.js.map": "/my-app-react-router/static/js/702.35efa09a.chunk.js.map",
+    "609.7c3995f1.chunk.js.map": "/my-app-react-router/static/js/609.7c3995f1.chunk.js.map",
+    "909.86eb38c5.chunk.js.map": "/my-app-react-router/static/js/909.86eb38c5.chunk.js.map",
+    "121.1aff82c5.chunk.js.map": "/my-app-react-router/static/js/121.1aff82c5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.8dad2cc5.js"
+  ]
+}
