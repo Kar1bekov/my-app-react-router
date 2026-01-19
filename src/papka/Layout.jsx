@@ -7,6 +7,7 @@ const Layout = () => {
       <Link to="/city" style={linkStyle}>City</Link>
       <Link to="/cars" style={linkStyle}>Cars</Link>
       <Link to="/animals" style={linkStyle}>Animals</Link>
+      <Link to="./kino" style={linkStyle}>Kino</Link>
     </nav>
   );
 };
